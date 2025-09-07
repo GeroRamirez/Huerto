@@ -126,7 +126,7 @@ h1 {
 
 /* --- Estilos para el Footer --- */
 footer {
-    background-color: #212529; /* Fondo oscuro */
+    background-color: #ffffff; /* Fondo oscuro */
 }
 
 /* Color para el título "Síguenos" */
@@ -156,3 +156,14 @@ footer p {
     color: #8B4513;
 }
 /* El contenido principal de la página (todo menos el navbar y el footer) debe crecer */
+footer{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+
+
+}
+html{
+    position: relative;
+    min-height: 100%;
+}

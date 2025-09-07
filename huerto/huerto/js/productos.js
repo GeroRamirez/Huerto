@@ -22,7 +22,11 @@ function addProductToCart(product) {
   }
 
   saveCart(cart);
-  alert(`${product.nombre} agregado al carrito`);
+  Swal.fire({
+  title: "Producto Agregado",
+  
+  icon: "success"
+});
 }
 
 // Función para renderizar el carrito en la página de carrito.html
@@ -104,7 +108,11 @@ function removeItem(productName) {
 function clearCart() {
   localStorage.removeItem('carrito');
   renderCart();
-  alert('El carrito ha sido vaciado.');
+  Swal.fire({
+  title: "Carrito Eliminado",
+  
+  icon: "success"
+});
 }
 
 // Inicializa los listeners para la página de productos

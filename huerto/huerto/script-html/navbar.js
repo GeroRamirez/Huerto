@@ -60,14 +60,14 @@ const footer = `
             <div class="row align-items-center">
                 <div class="col-md-12 text-center d-flex justify-content-center align-items-center flex-wrap">
                     <h5 class="my-2 me-4">Síguenos:</h5>
-                    <a href="#" class="mx-3" target="_blank" aria-label="Instagram">
-                        <i class="fab fa-instagram fa-2x"></i>
+                    <a href="www.facebook.com" class="mx-3" target="_blank" aria-label="Instagram">
+                        <i class="text-primary bi bi-facebook"></i>
                     </a>
                     <a href="#" class="mx-3" target="_blank" aria-label="Twitter">
-                        <i class="fab fa-x-twitter fa-2x"></i>
+                        <i class="bi bi-whatsapp"></i>
                     </a>
                     <a href="#" class="mx-3" target="_blank" aria-label="Facebook">
-                        <i class="fab fa-facebook-f fa-2x"></i>
+                        <i class="text-danger-emphasis bi bi-instagram"></i>
                     </a>
                     <a href="mailto:tu_email@ejemplo.com" class="mx-3" aria-label="Correo electrónico">
                         <i class="fas fa-envelope fa-2x"></i>
